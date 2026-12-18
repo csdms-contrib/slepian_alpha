@@ -5,7 +5,7 @@ SIAM Review, 48 (3), 504–536, 2006, <a href="http://dx.doi.org/10.1137/S003614
 which you may cite if you find any of these routines useful! 
 
 ## Latest release
-[![DOI](https://zenodo.org/badge/6548/csdms-contrib/slepian_alpha.svg)](https://zenodo.org/badge/latestdoi/6548/csdms-contrib/slepian_alpha)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.592782.svg)](https://doi.org/10.5281/zenodo.592782)
 
 [![View slepian_alpha on File Exchange](https://www.mathworks.com/matlabcentral/images/matlab-file-exchange.svg)](https://www.mathworks.com/matlabcentral/fileexchange/71416-slepian_alpha)
 
